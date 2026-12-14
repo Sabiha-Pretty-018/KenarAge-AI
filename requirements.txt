@@ -1,3 +1,5 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.14.0+cpu
 numpy==2.2.6
 pandas==2.2.3
 scikit-learn==1.6.1
@@ -5,5 +7,4 @@ joblib==1.4.2
 transformers==4.52.4
 sentencepiece==0.2.1
 huggingface_hub>=0.30.0,<1.0
-torch>=2.6,<3
 streamlit==1.68.0
