@@ -1,0 +1,70 @@
+{
+  "source": "report_outputs (8).zip / metrics_summary.csv",
+  "evaluation": "benchmark_test / held-out test / slice=all",
+  "rows": [
+    {
+      "task": "seller",
+      "task_name": "Smishing",
+      "model": "tfidf_svm",
+      "model_name": "TF-IDF + Linear SVM",
+      "support": 1389,
+      "accuracy": 0.9956803455723542,
+      "macro_f1": 0.99571551357291
+    },
+    {
+      "task": "sarcasm",
+      "task_name": "Sarcasm",
+      "model": "tfidf_svm",
+      "model_name": "TF-IDF + Linear SVM",
+      "support": 1788,
+      "accuracy": 0.6269574944071589,
+      "macro_f1": 0.6261590047086134
+    },
+    {
+      "task": "aspect",
+      "task_name": "Aspect sentiment",
+      "model": "tfidf_svm",
+      "model_name": "TF-IDF + Linear SVM",
+      "support": 42060,
+      "accuracy": 0.9366619115549216,
+      "macro_f1": 0.6733810955105871
+    },
+    {
+      "task": "seller",
+      "task_name": "Smishing",
+      "model": "xlmr",
+      "model_name": "Shared XLM-R",
+      "support": 1389,
+      "accuracy": 0.9870410367170628,
+      "macro_f1": 0.987077083299994
+    },
+    {
+      "task": "sarcasm",
+      "task_name": "Sarcasm",
+      "model": "xlmr",
+      "model_name": "Shared XLM-R",
+      "support": 1788,
+      "accuracy": 0.62751677852349,
+      "macro_f1": 0.6208299208299208
+    },
+    {
+      "task": "aspect",
+      "task_name": "Aspect sentiment",
+      "model": "xlmr_sarcasm_aware",
+      "model_name": "XLM-R (sarcasm-aware aspect)",
+      "support": 42060,
+      "accuracy": 0.8854018069424632,
+      "macro_f1": 0.5552493303084874
+    },
+    {
+      "task": "sarcasm",
+      "task_name": "Sarcasm",
+      "model": "banglabert_sarcasm",
+      "model_name": "BanglaBERT/ELECTRA (sarcasm)",
+      "support": 1788,
+      "accuracy": 0.6616331096196868,
+      "macro_f1": 0.6629354573505596
+    }
+  ],
+  "note": "Accuracy and Macro-F1 are separate. Aspect support counts aspect-level decisions, not unique reviews."
+}

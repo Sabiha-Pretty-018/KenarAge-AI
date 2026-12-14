@@ -1,0 +1,1 @@
+Copy xlmr_config.json and xlmr_delta.pt here from your extracted KenarAge_Streamlit_xlmr package.
